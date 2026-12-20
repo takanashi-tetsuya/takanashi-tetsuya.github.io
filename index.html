@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Angela.E Balzac（takanashi-tetsuya）的個人網站與專案。">
+  <title>Angela.E Balzac</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13" />
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none"
+        d="M12 .5C5.38.5 0 5.88 0 12.5c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58l-.02-2.24c-3.34.72-4.04-1.42-4.04-1.42-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.09-.73.09-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.53 11.53 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.65.24 2.87.12 3.17a4.64 4.64 0 0 1 1.24 3.22c0 4.61-2.81 5.62-5.48 5.92.43.37.81 1.1.81 2.22l-.01 3.3c0 .32.21.7.83.58A12 12 0 0 0 12 .5Z" />
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="2" />
+      <path d="m3 6 9 7 9-7" />
+    </symbol>
+  </svg>
+  <header>
+    <a href="https://github.com/takanashi-tetsuya" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#github"/></svg>takanashi-tetsuya
+    </a>
+    <div class="languages" role="group" aria-label="語言" data-label="Language">
+      <button lang="zh-Hant" aria-pressed="true">繁中</button>
+      <span aria-hidden="true">/</span>
+      <button lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="name">
+      <h1 id="name">Angela.E Balzac</h1>
+      <p class="motto" lang="en">Exiled from paradise, in search of a reason to be.</p>
+      <div class="mail">
+        <a id="email" href="mailto:isenasakujp@gmail.com">
+          <svg aria-hidden="true"><use href="#mail"/></svg>isenasakujp@gmail.com</a>
+        <button id="copy" type="button" aria-label="複製信箱" data-label="Copy email address">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="8" y="8" width="13" height="13" rx="2"/>
+            <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/>
+          </svg>
+        </button>
+        <span role="status"></span>
+      </div>
+    </section>
+    <a class="portrait" href="assets/angela.png" target="_blank" rel="noopener" aria-label="開啟安潔拉的透明立繪" data-label="Open the full portrait of Angela">
+      <img src="assets/angela.png" alt="Angela Balzac" width="590" height="952">
+    </a>
+    <section id="projects" aria-labelledby="work-title">
+      <div class="section-title">
+        <h2 id="work-title" data-en="Projects">專案</h2>
+        <a href="https://github.com/takanashi-tetsuya?tab=repositories" target="_blank" rel="noopener">
+          <span data-en="All repositories">全部專案</span><svg aria-hidden="true"><use href="#external"/></svg>
+        </a>
+      </div>
+      <ul>
+        <li>
+          <a class="project" href="https://github.com/takanashi-tetsuya/northstar" target="_blank" rel="noopener">
+            <h3>Northstar<svg aria-hidden="true"><use href="#external"/></svg></h3>
+            <p data-en="An XMPP server written in Rust with support for group chat and federation.">用 Rust 開發的 XMPP 伺服器，支援群組聊天和跨伺服器通訊。</p>
+          </a>
+        </li>
+        <li>
+          <a class="project" href="https://github.com/takanashi-tetsuya/angela_bot" target="_blank" rel="noopener">
+            <h3>Angela<svg aria-hidden="true"><use href="#external"/></svg></h3>
+            <p data-en="An AI chatbot that runs locally and doubles as a desktop pet.">可在本機執行的 AI 聊天機器人，附帶桌寵功能。</p>
+          </a>
+        </li>
+        <li>
+          <a class="project" href="https://github.com/takanashi-tetsuya/denial-pdx234" target="_blank" rel="noopener">
+            <h3>Denial for Xperia 1 V<svg aria-hidden="true"><use href="#external"/></svg></h3>
+            <p data-en="A port of Arch Linux ARM and the Denial desktop to the Sony Xperia 1 V.">在 Sony Xperia 1 V 上原生執行 Arch Linux ARM 和 Denial 桌面。</p>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <span>© 2026 Angela.E Balzac</span>
+    <a href="https://rakuen-tsuiho.com/1/top.html" target="_blank" rel="noopener">
+      <span data-en="Artwork from Expelled from Paradise">立繪出處《樂園追放》</span>
+      <svg aria-hidden="true"><use href="#external"/></svg>
+    </a>
+  </footer>
+</body>
+</html>
